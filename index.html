@@ -31,6 +31,12 @@
                 <button class="btn-header-icon" title="Quản lý tài khoản" onclick="openAccModal()"> 👥 </button>
                 <button class="btn-header-icon" title="Bộ lọc tìm kiếm" onclick="openFilterModal()"> 🔍 </button>
             </div>
+          <div class="marquee-announcement" id="app-announcement">
+    <div class="marquee-content">
+        <span class="marquee-text">📢 Vui lòng không xóa bộ nhớ đệm trình duyệt nếu không sao lưu thường xuyên. Hãy dùng tính năng Xuất dữ liệu trong mục Tài khoản để sao lưu tránh mất dữ liệu!</span>
+    </div>
+    <button class="btn-close-marquee" onclick="document.getElementById('app-announcement').style.display='none'">×</button>
+</div>
             <div class="total-display"><span>TỔNG GIÁ TRỊ KHO ƯỚC TÍNH</span><strong id="inv-total">0 xu</strong></div>
             <div class="grid-container" id="inv-grid"></div>
             <button class="bottom-calc-btn" onclick="openCalcModal()">CÂN NÔNG SẢN</button>
